@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* HEADER */
+
+header {
+    background: #0d47a1;
+    color: white;
+    padding: 20px;
+}
+
+.logo {
+    width: 120px;
+}
+
+.tagline {
+    font-size: 14px;
+}
+
+/* HERO SECTION WITH BACKGROUND IMAGE */
+
+.hero {
+    height: 100vh;
+    background: url('assets/hero-bg.jpg') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: relative;
+}
+
+/* Dark Overlay */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.hero h2,
+.hero p {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h2 {
+    font-size: 36px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* SERVICES */
+
+.services {
+    padding: 50px 20px;
+    background: #f5f7fa;
+}
+
+.service-box {
+    background: white;
+    margin: 15px auto;
+    padding: 20px;
+    width: 80%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+/* CONTACT */
+
+.contact {
+    padding: 50px 20px;
+    background: #e3f2fd;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: auto;
+}
+
+input, select, textarea {
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 12px;
+    background: #ff6f00;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e65100;
+}
+
+footer {
+    background: #0d47a1;
+    color: white;
+    padding: 15px;
+}
